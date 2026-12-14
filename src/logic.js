@@ -1,6 +1,6 @@
 /* ================= TEXT: [Russian, Turkmen, English] ================= */
 const TX={
-note:['Тест 5 · временные цифры','Synag 5 · wagtlaýyn sanlar','Test 5 · placeholder numbers'],
+note:['Тест 6 · временные цифры','Synag 6 · wagtlaýyn sanlar','Test 6 · placeholder numbers'],
 money:['Деньги','Pul','Money'],stud:['Ученики','Okuwçylar','Students'],learn:['Обучение','Okuw','Learning'],par:['Родители','Ene-atalar','Parents'],
 seasons:[['Зима','Весна','Лето','Осень'],['Gyş','Ýaz','Tomus','Güýz'],['Winter','Spring','Summer','Autumn']],
 brk:['Каникулы','Dynç alyş','Break week'],openTag:['запись открыта','ýazylyş açyk','sign-up open'],
